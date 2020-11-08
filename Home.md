@@ -1,6 +1,13 @@
 **Vending-Machine**
 
-This is Web application implementation of a vending machine that vends products based upon four (4) denominations of coins and returns coins if there is no item. The Web application is required to perform the following functionalities: •When the application loads, it loads data about all the instances from the products and Coins and visualizes this data in some way. (e.g. A table with all the data) •The application must have some mechanism for refreshing all the data from the API without having to reload the entire application (e.g. A refresh data button) •The application must have some mechanism for refreshing the data of only a section (products or coins) •The application should show the user some indication that it is refreshing/loading new data.
+This is Web application implementation of a vending machine that vends products based upon four (4) denominations of coins and returns coins if there is no item. 
+
+**The Web application is required to perform the following functionalities:
+ 
+•When the application loads, it loads data about all the instances from the products and Coins and visualizes this data in some way. (e.g. A table with all the data). 
+•The application must have some mechanism for refreshing all the data from the API without having to reload the entire application (e.g. A refresh data button). 
+•The application must have some mechanism for refreshing the data of only a section (products or coins). 
+•The application should show the user some indication that it is refreshing/loading new data.
 
 Functional Requirements:
 
@@ -15,10 +22,13 @@ Functional Requirements:
 *  The outputs should be mathematically reliable.
 *   Shows a great amount of data integrity and usability.
 
-Software Framework Description: 
+Software Framework Description:
+ 
 AngularJS AngularJS is a structural framework for dynamic web apps. It lets you use HTML as your template language and lets you extend HTML's syntax to express your application's components clearly and succinctly. AngularJS's data binding and dependency injection eliminate much of the code you would otherwise have to write. It's easier to work with and has interface templates available to help save on time on the front-end coding.
 
-Programming languages used: Javascript Python
+Programming languages used: 
+Javascript 
+Python
 
 High-Level Architectural Descriptions UML Diagrams
 
