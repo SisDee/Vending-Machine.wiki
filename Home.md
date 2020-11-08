@@ -1,4 +1,4 @@
-**Vending-Machine**
+******Vending-Machine******
 
 This is Web application implementation of a vending machine that vends products based upon four (4) denominations of coins and returns coins if there is no item. 
 
@@ -30,7 +30,7 @@ Programming languages used:
 Javascript 
 Python
 
-High-Level Architectural Descriptions UML Diagrams
+****High-Level Architectural Descriptions UML Diagrams****
 
 Description of viewpoints:
 
