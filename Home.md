@@ -30,34 +30,21 @@ Programming languages used:
 Javascript 
 Python
 
-****High-Level Architectural Descriptions UML Diagrams****
+****High-Level Architectural Descriptions****
+The type of software Architecture used is the** Model-View-Controller** (MVC) ,is an architectural pattern that separates an application into three main logical components: the model, the view, and the controller. Each of these components are built to handle specific development aspects of an application. MVC is one of the most frequently used industry-standard web development framework to create scalable and extensible projects.
 
-Description of viewpoints:
 
-    Development View Component Diagram:
+MVC Components
 
-The figure below is a component diagram. It shows the system’s physical structure and pays attention to the system’s components and how they relate.
+Following are the components of MVC −
+Model View Controller
 
-    Logical View State Diagram:
 
-State Machine Diagrams demonstrate the business rules for the absolute changes in states, inherent in the attributes of the objects. They are useful for modeling potential states of objects, as well as transitioning between states.
+**Model**
+The Model component corresponds to all the data-related logic that the user works with. This can represent either the data that is being transferred between the View and Controller components or any other business logic-related data. For example, a Customer object will retrieve the customer information from the database, manipulate it and update it data back to the database or use it to render data.
 
-Class Diagram:
+**View**
+The View component is used for all the UI logic of the application. For example, the Customer view will include all the UI components such as text boxes, dropdowns, etc. that the final user interacts with.
 
-The Domain Class Model Diagram shows the relationships, between the various classes and how they interact with one another. This would typically be useful to the designers of the database, interface designers, and analysts, who would be concerned with optimizing performance and such.
-
-3.Physical View Deployment Diagram:
-
-A deployment diagram is a diagram that shows the relationship between run-time processing nodes and the components that live on them, in other words, it is a kind of structure diagram that is used in modeling the physical aspects of an object-oriented system.
-
-    Process View Activity Diagram:
-
-An activity diagram shows the processes that a user will go through from beginning to end and how to system would respond given different actions during this process.
-
-Sequence Diagram:
-
-This System Sequence Diagram shows the dialogue (input and output) between the actors and the system, such as the exchange of messages or the flow of data. A System Sequence Diagram would typically be used by the interface design and the systems analysis teams.
-
- 5. Scenarios Use Case Diagram:
-
-Use case diagrams are used to show the relationships between use cases (actionable events), actors, and the system
+**Controller**
+Controllers act as an interface between Model and View components to process all the business logic and incoming requests, manipulate data using the Model component and interact with the Views to render the final output. For example, the Customer controller will handle all the interactions and inputs from the Customer View and update the database using the Customer Model. The same controller will be used to view the Customer data.
